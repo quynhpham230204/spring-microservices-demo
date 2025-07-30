@@ -6,9 +6,14 @@
 	<artifactId>spring-microservices</artifactId>
 	<version>1.0</version>
     <packaging>pom</packaging>
+    <modules>
+        <module>config-service</module>
+		<module>discovery-service</module>
+		<module>gateway-service</module>
+	</modules>
 
 
-	<parent>
+    <parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
 		<version>3.5.4</version>
