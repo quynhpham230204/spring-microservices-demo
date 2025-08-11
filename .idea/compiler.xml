@@ -17,7 +17,7 @@
       <module name="config-service" options="-parameters" />
       <module name="discovery-service" options="-parameters" />
       <module name="gateway-service" options="-parameters" />
-      <module name="spring-microservices" options="-parameters" />
+      <module name="spring-microservices" options="" />
     </option>
   </component>
 </project>
